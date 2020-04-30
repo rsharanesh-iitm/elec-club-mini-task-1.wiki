@@ -1,5 +1,5 @@
 # Lightweight Arduino GSM Mobile Phone 
-## Description:
+## Description
 The lightweight mobile is capable of the following National/International features:
 * Make Calls
 * Receive Calls
@@ -19,6 +19,6 @@ DCS 1800 also known as Personal Communications Network (PCN). An upbanded versio
 Nextion is a seamless Human Machine Interface (HMI) solution that provides a control and visualization interface between a human and a process, machine, application or appliance. Nextion is mainly applied to Internet of thing (IoT) or consumer electronics field. It is the best solution to replace the traditional LCD and LED Nixie tube.Nextion includes a hardware part (a series of TFT boards) and a software part (the Nextion editor). The Nextion TFT board uses only one serial port to communicate. It lets users avoid the hassle of wiring. We noticed that most engineers spend much time in application development but get unsatisfactory results. As a solution to this situation, Nextion editor has mass components such as button, text, progress bar, slider, instrument panel etc. to enrich the interface design. Furthermore, the drag-and-drop function ensures that users spend less time in programming, which will reduce 99% of their development workloads. With the help of this WYSIWYG editor, designing a GUI is a piece of cake. It's easy to adapt Nextion family HMI to existing projects. Users just need to provide it with a UART. UART is Universal Asynchronous Reciever/Transmittter,  is a computer hardware device for asynchronous serial communication in which the data format and transmission speeds are configurable. The electric signaling levels and methods are handled by a driver circuit external to the UART. A UART is usually an individual (or part of an) integrated circuit (IC) used for serial communications over a computer or peripheral device serial port. One or more UART peripherals are commonly integrated in microcontroller chips. A related device, the universal synchronous and asynchronous receiver-transmitter (USART) also supports synchronous operation.
  
  
-## Sample Image:
+## Sample Image
 ![](https://hackster.imgix.net/uploads/attachments/304648/img_9535_vbiwaba652_k5ugaKpEN9.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
