@@ -24,3 +24,4 @@ Here is the list of all the project and their source along with the link to thei
 22. [Add Wireless Charging to Any Phone](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Add-Wireless-Charging-to-Any-Phone#add-wireless-charging-to-any-phone) Taken from Instructables
 23. [Persistence of Vision Fidget Spinner](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Persistence-of-Vision-Fidget-Spinner#persistence-of-vision-fidget-spinner) Taken from Instructables
 24. [Vectron AI](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Vectron-AI#vectron-ai) Taken from Instructables
+25. [Easy IoT Weather Station With Multiple Sensors](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Easy-IoT-Weather-Station-With-Multiple-Sensors#easy-iot-weather-station-with-multiple-sensors) Taken from Instructables
