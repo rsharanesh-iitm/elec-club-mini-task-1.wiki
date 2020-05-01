@@ -16,7 +16,7 @@ Here is the list of all the project and their source along with the link to thei
 14. [A Game That Learns How to Play Itself](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/A-Game-That-Learns-How-to-Play-Itself#a-game-that-learns-how-to-play-itself) Taken from Arduino Project Hub
 15. [Automated Navigation Robot With Gas (MQ 2), Temperature & Humidity (DHT11) Sensors](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Automated-Navigation-Robot-With-Gas-(MQ-2),-Temperature-&-Humidity-(DHT11)-Sensors#automated-navigation-robot-with-gas-mq-2-temperature--humidity-dht11-sensors) Taken from Instructables
 16. [Gesture control robot using Gyro and Accelerometer](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Gesture-control-robot-using-Gyro-and-Accelerometer#gesture-control-robot-using-gyro-and-accelerometer)
-17. [Pac-Man treasure hunt on the terminal](Learning CLI in RPi)[https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Pac-Man-treasure-hunt-on-the-terminal-(Learning-CLI-in-RPi)#pac-man-treasure-hunt-on-the-terminal-learning-cli-in-rpi)
+17. [Pac-Man treasure hunt on the terminal(Learning CLI in RPi)](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Pac-Man-treasure-hunt-on-the-terminal-(Learning-CLI-in-RPi)#pac-man-treasure-hunt-on-the-terminal-learning-cli-in-rpi)
 18. [Build a LAMP Web Server with WordPress](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Build-a-LAMP-Web-Server-with-WordPress#build-a-lamp-web-server-with-wordpress)
 19. [Tweeting Babbage](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Tweeting-Babbage#tweeting-babbage)
 20. [Pool Controller](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Pool-Controller#pool-controller)
