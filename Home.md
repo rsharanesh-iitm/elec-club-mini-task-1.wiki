@@ -20,3 +20,6 @@ Here is the list of all the project and their source along with the link to thei
 18. [Build a LAMP Web Server with WordPress](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Build-a-LAMP-Web-Server-with-WordPress#build-a-lamp-web-server-with-wordpress)
 19. [Tweeting Babbage](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Tweeting-Babbage#tweeting-babbage)
 20. [Pool Controller](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Pool-Controller#pool-controller)
+21. [Where is the Space Station?](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Where-is-the-Space-Station%3F#where-is-the-space-station)
+22. [Add Wireless Charging to Any Phone](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Add-Wireless-Charging-to-Any-Phone#add-wireless-charging-to-any-phone)
+23. [Persistence of Vision Fidget Spinner](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Persistence-of-Vision-Fidget-Spinner#persistence-of-vision-fidget-spinner)
