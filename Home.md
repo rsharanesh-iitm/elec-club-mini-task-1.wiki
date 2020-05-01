@@ -9,3 +9,9 @@ Here is the list of all the project and their source along with the link to thei
 7. [Smart Garbage Monitoring System Using Arduino wifi shield 101](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Smart-Garbage-Monitoring-System-Using-Arduino-101) Taken from Arduino Project Hub
 8. [Real-Time 2G/3G/LTE Arduino GPS Tracker + IoT Dashboard](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Real-Time-2G-3G-LTE-Arduino-GPS-Tracker---IoT-Dashboard) Taken from Arduino Project Hub
 9. [Water Quality Monitoring and Notification System](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Water-Quality-Monitoring-and-Notification-System) Taken from Arduino Project Hub
+10.[Alzheimer's Assistant](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Alzhemier%E2%80%99s-Assistant#alzheimers-assistant)
+11.[Easy Motion and Gesture Detection by PIR Sensor & Arduino](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Easy-Motion-and-Gesture-Detection-by-PIR-Sensor-&-Arduino#easy-motion-and-gesture-detection-by-pir-sensor--arduino)
+12.[WARAN - Home Automation](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/WARAN---Home-Automation#waran---home-automation)
+13.[Pushing Data to Google Docs](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Pushing-Data-to-Google-Docs#pushing-data-to-google-docs)
+14.[A Game That Learns How to Play Itself](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/A-Game-That-Learns-How-to-Play-Itself#a-game-that-learns-how-to-play-itself)
+15.[Automated Navigation Robot With Gas (MQ 2), Temperature & Humidity (DHT11) Sensors](https://github.com/rsharanesh-iitm/elec-club-mini-task-1/wiki/Automated-Navigation-Robot-With-Gas-(MQ-2),-Temperature-&-Humidity-(DHT11)-Sensors#automated-navigation-robot-with-gas-mq-2-temperature--humidity-dht11-sensors)
